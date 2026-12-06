@@ -1,19 +1,114 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    android:orientation="vertical"
+    android:padding="32dp">
 
     <TextView
+        android:id="@+id/Titulo"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        android:text="Survival minería"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#0840E7"/>
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <TextView
+        android:id="@+id/Player"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="4dp"
+        android:text="Jugador:" />
+
+    <TextView
+        android:id="@+id/Pickaxe"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="4dp"
+        android:text="Pico:" />
+
+    <TextView
+        android:id="@+id/Durability"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="4dp"
+        android:text="Durabilidad:" />
+
+    <TextView
+        android:id="@+id/Wood"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="4dp"
+        android:text="Madera:" />
+
+    <TextView
+        android:id="@+id/Stone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="4dp"
+        android:text="Piedra:" />
+
+    <TextView
+        android:id="@+id/Iron"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="4dp"
+        android:text="Hierro:" />
+
+    <TextView
+        android:id="@+id/Gold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="4dp"
+        android:text="Oro:" />
+
+    <TextView
+        android:id="@+id/Diamond"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="4dp"
+        android:text="Diamante:" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btnWood"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recoger madera"/>
+        <Button
+            android:id="@+id/btnStone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recoger piedra"/>
+        <Button
+            android:id="@+id/btnIron"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recoger hierro"/>
+        <Button
+            android:id="@+id/btnGold"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recoger oro"/>
+        <Button
+            android:id="@+id/btnDiamond"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recoger diamante"/>
+        <Button
+            android:id="@+id/btnUpgrade"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mejorar pico"/>
+    </LinearLayout>
+
+
+
+</LinearLayout>
