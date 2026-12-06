@@ -4,7 +4,8 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="32dp">
+    android:padding="32dp"
+    android:background="#D8E0E6">
 
 
     <TextView
@@ -14,39 +15,62 @@
         android:text="Survival minería"
         android:textSize="32sp"
         android:textStyle="bold"
-        android:textColor="#0840E7"
-        android:layout_marginBottom="20dp"/>
+        android:textColor="#000773"
+        android:layout_marginBottom="32dp"/>
 
-    <Button
+    <androidx.appcompat.widget.AppCompatButton
         android:id="@+id/btnWoodPick"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Hacer pico de madera"/>
-    <Button
+        android:text="Hacer pico de madera"
+        android:background="@drawable/boton_custom"
+        android:textColor="@color/white"
+        android:layout_margin="5dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
         android:id="@+id/btnStonePick"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Hacer pico de piedra"/>
-    <Button
+        android:text="Hacer pico de piedra"
+        android:background="@drawable/boton_custom"
+        android:textColor="@color/white"
+        android:layout_margin="5dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
         android:id="@+id/btnIronPick"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Hacer pico de hierro"/>
-    <Button
+        android:text="Hacer pico de hierro"
+        android:background="@drawable/boton_custom"
+        android:textColor="@color/white"
+        android:layout_margin="5dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
         android:id="@+id/btnGoldPick"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Hacer pico de oro"/>
-    <Button
+        android:text="Hacer pico de oro"
+        android:background="@drawable/boton_custom"
+        android:textColor="@color/white"
+        android:layout_margin="5dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
         android:id="@+id/btnDiamondPick"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Hacer pico de diamante"/>
-    <Button
+        android:text="Hacer pico de diamante"
+        android:background="@drawable/boton_custom"
+        android:textColor="@color/white"
+        android:layout_margin="5dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
         android:id="@+id/btnBack"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Volver a minar"/>
+        android:text="Volver a minar"
+        android:background="@drawable/boton_custom"
+        android:textColor="@color/white"
+        android:layout_margin="15dp"/>
 
 
 
@@ -61,6 +85,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:padding="4dp"
+            android:textSize="16sp"
             android:text="Madera:" />
 
         <TextView
@@ -68,6 +93,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:padding="4dp"
+            android:textSize="16sp"
             android:text="Piedra:" />
 
         <TextView
@@ -75,6 +101,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:padding="4dp"
+            android:textSize="16sp"
             android:text="Hierro:" />
 
         <TextView
@@ -82,6 +109,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:padding="4dp"
+            android:textSize="16sp"
             android:text="Oro:" />
 
         <TextView
@@ -89,6 +117,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:padding="4dp"
+            android:textSize="16sp"
             android:text="Diamante:" />
 
 

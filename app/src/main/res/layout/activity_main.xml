@@ -4,7 +4,8 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="32dp">
+    android:padding="32dp"
+    android:background="#D8E0E6">
 
     <TextView
         android:id="@+id/Titulo"
@@ -13,13 +14,14 @@
         android:text="Survival minería"
         android:textSize="32sp"
         android:textStyle="bold"
-        android:textColor="#0840E7"/>
+        android:textColor="#000773"/>
 
     <TextView
         android:id="@+id/Player"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:padding="4dp"
+        android:textSize="16sp"
         android:text="Jugador:" />
 
     <TextView
@@ -27,6 +29,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:padding="4dp"
+        android:textSize="16sp"
         android:text="Pico:" />
 
     <TextView
@@ -34,6 +37,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:padding="4dp"
+        android:textSize="16sp"
         android:text="Durabilidad:" />
 
     <TextView
@@ -41,6 +45,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:padding="4dp"
+        android:textSize="16sp"
         android:text="Madera:" />
 
     <TextView
@@ -48,6 +53,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:padding="4dp"
+        android:textSize="16sp"
         android:text="Piedra:" />
 
     <TextView
@@ -55,6 +61,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:padding="4dp"
+        android:textSize="16sp"
         android:text="Hierro:" />
 
     <TextView
@@ -62,6 +69,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:padding="4dp"
+        android:textSize="16sp"
         android:text="Oro:" />
 
     <TextView
@@ -69,6 +77,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:padding="4dp"
+        android:textSize="16sp"
         android:text="Diamante:" />
 
     <LinearLayout
@@ -77,36 +86,59 @@
         android:orientation="vertical"
         android:gravity="center">
 
-        <Button
+        <androidx.appcompat.widget.AppCompatButton
             android:id="@+id/btnWood"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Recoger madera"/>
-        <Button
+            android:text="Recoger madera"
+            android:background="@drawable/boton_custom"
+            android:textColor="@color/white"
+            android:layout_margin="5dp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
             android:id="@+id/btnStone"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Recoger piedra"/>
-        <Button
+            android:text="Recoger piedra"
+            android:background="@drawable/boton_custom"
+            android:textColor="@color/white"
+            android:layout_margin="5dp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
             android:id="@+id/btnIron"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Recoger hierro"/>
-        <Button
+            android:text="Recoger hierro"
+            android:background="@drawable/boton_custom"
+            android:textColor="@color/white"
+            android:layout_margin="5dp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
             android:id="@+id/btnGold"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Recoger oro"/>
-        <Button
+            android:text="Recoger oro"
+            android:background="@drawable/boton_custom"
+            android:textColor="@color/white"
+            android:layout_margin="5dp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
             android:id="@+id/btnDiamond"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Recoger diamante"/>
-        <Button
+            android:text="Recoger diamante"
+            android:background="@drawable/boton_custom"
+            android:textColor="@color/white"
+            android:layout_margin="5dp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
             android:id="@+id/btnUpgrade"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Mejorar pico"/>
+            android:text="Mejorar pico"
+            android:background="@drawable/boton_custom"
+            android:textColor="@color/white"
+            android:layout_margin="15dp"/>
     </LinearLayout>
 
 
